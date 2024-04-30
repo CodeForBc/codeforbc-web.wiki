@@ -1,4 +1,6 @@
-Website of OpenBC
+# CodeForBC-Web
+
+Website of CodeForBC
 
 ## Table of Contents
 
