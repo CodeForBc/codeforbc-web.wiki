@@ -1,3 +1,5 @@
+# Coding Style Guide
+
 ## Table of contents
 
 * [Coding style guide](#coding-style-guide)
