@@ -1,3 +1,4 @@
+CodeForBC Website App Structure
 ```
 my-nextjs-app/
 │
