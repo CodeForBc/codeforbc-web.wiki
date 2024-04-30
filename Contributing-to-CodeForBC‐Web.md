@@ -1,3 +1,5 @@
+# Contributing to CodeForBC-Web
+
 ## Table of Contents
 
 -   [Setting up the Project Locally](#setting-up-the-project-locally)
